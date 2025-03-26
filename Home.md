@@ -19,7 +19,7 @@
   * Frequency of use: everyday purchases or use (whenever the user needs)
 
 
-* UC1: Collect users purchase details
+* UC1: Manage and collect users purchase details
 
   * [FR1: Users shall be able to use CRUD operations](https://github.com/kevinbsu/CS690-FinalProject/issues/1)
   * [FR2: Users shall be able to login](https://github.com/kevinbsu/CS690-FinalProject/issues/2)
@@ -35,10 +35,37 @@
   4. User can expand the details of the items with the arrow down
   * Frequency of use: Regular (24/7) uses to check items
 
-* UC2: Collect users purchase details
+* UC2: Manage different views of the category (ie. easier to locate items)
 
   1. [FR1: Users shall see category headings](https://github.com/kevinbsu/CS690-FinalProject/issues/5)
   2. [FR2: Users shall be able to view more](https://github.com/kevinbsu/CS690-FinalProject/issues/6)
-  3. [[FR3: Users shall be able to use search options ](https://github.com/kevinbsu/CS690-FinalProject/issues/7)
+  3. [FR3: Users shall be able to use search options ](https://github.com/kevinbsu/CS690-FinalProject/issues/7)
  
+* ID: UC3
+* Actor: User
+* Flow:
+  1. User logins into the software
+  2. User can attach documents (ie. warranties, policies, store details)
+  3. User receives a successful messages once completed
+  4. User receives push notifications on some occasion of status (ie. expiring, repurchase items)
+  5. User can view this documents under the product anytime
+  * Frequency of use: Not regular uses (Once a week)
 
+* UC3: Manage documents for insurance, warranties, policies in case of damage
+
+  1. [FR1: Users shall be able to attach documents](https://github.com/kevinbsu/CS690-FinalProject/issues/8)
+  2. [FR2: Users shall see push notification](https://github.com/kevinbsu/CS690-FinalProject/issues/9)
+ 
+* ID: UC4
+* Actor: System
+* Flow:
+  1. System asks for user login and authentication
+  2. System checks for user's persistence storage
+  3. Systems throw error if not exist or not successful
+  4. Systems show an alert message asking users to "create new account or re-enter the passwords".
+  * Frequency of use: Regularly, every time the users login
+
+* UC4: Manage security layers of login system (authentication layer)
+
+  1. [FR1: System Login ](https://github.com/kevinbsu/CS690-FinalProject/issues/10)
+ 
