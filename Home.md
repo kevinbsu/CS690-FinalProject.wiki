@@ -68,4 +68,42 @@
 * UC4: Manage security layers of login system (authentication layer)
 
   1. [NFR1: System Login ](https://github.com/kevinbsu/CS690-FinalProject/issues/10)
- 
+
+* ID: UC5 (Non-Functional Req.)
+* Actor: System (Usability)
+* Flow:
+  1. Users login the software
+  2. Systems show username and passwords input fields
+  3. All the buttons on the logins, CRUD operations, and details of items, etc. are visible and accessible
+  4. Users logout the software and show alert message successful
+  * Frequency of use: Regularly, every time the users login and logout
+
+* UC5: Usability of the applications 
+
+  1. [NFR2: User interfaces of the application](https://github.com/kevinbsu/CS690-FinalProject/issues/11)
+
+* ID: UC6 (Non-Functional Req.)
+* Actor: System (Accessible by disabilities)
+* Flow:
+  1. Users login the software
+  2. Users can access to keyboard, see alt text for images
+  3. Users see highlights elements for easy access
+  4. Users see errors
+  * Frequency of use: Regular uses
+
+* UC6: WCAG for disabilities
+
+  1. [NFR3: WCAG requirements](https://github.com/kevinbsu/CS690-FinalProject/issues/12)
+
+* ID: UC7 (Non-Functional Req.)
+* Actor: System (Performance)
+* Flow:
+  1. Users login the software
+  2. Users see critical features within 3-5 seconds (tolerance before users exit the application)
+  3. Users submits the input fields and see an alert messages (3-5 seconds within submission)
+  4. Users see errors for incomplete input fields
+  * Frequency of use: Regular uses
+
+* UC7: System performance
+
+  1. [NFR4: System Performance Requirement](https://github.com/kevinbsu/CS690-FinalProject/issues/13)
