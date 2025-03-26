@@ -6,7 +6,7 @@
 * BR3: We create the attachment for the documents, warranties, policies to track valuable items and insurance review in case of damage.
 * BR4: We create push notifications on duplicated items, repurchase items, expiring documents (date, status) that come with the valuable items.
 * BR5: We increase the security of the platform by integrating authentication for each user.
-Objective of BR is to create a system that help users retain important details about their valuable assets or purchased items. Generally, valuable assets have warranty to help 100% of the cost and the functionality of this system allow users to attach a important documents. In addition, the system separates different category of items to reduce the number of duplicated purchases. Essentially, this functionality reduce the duplication purchase by 50% of similar types.
+* Objective of BR is to create a system that help users retain important details about their valuable assets or purchased items. Generally, valuable assets have warranty to help 100% of the cost and the functionality of this system allow users to attach a important documents. In addition, the system separates different category of items to reduce the number of duplicated purchases. Essentially, this functionality reduce the duplication purchase by 50% of similar types.
 
 ### Use Cases
 
