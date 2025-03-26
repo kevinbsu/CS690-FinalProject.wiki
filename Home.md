@@ -56,7 +56,7 @@
   1. [FR1: Users shall be able to attach documents](https://github.com/kevinbsu/CS690-FinalProject/issues/8)
   2. [FR2: Users shall see push notification](https://github.com/kevinbsu/CS690-FinalProject/issues/9)
  
-* ID: UC4
+* ID: UC4 (Non-Functional Req.)
 * Actor: System
 * Flow:
   1. System asks for user login and authentication
@@ -67,5 +67,5 @@
 
 * UC4: Manage security layers of login system (authentication layer)
 
-  1. [FR1: System Login ](https://github.com/kevinbsu/CS690-FinalProject/issues/10)
+  1. [NFR1: System Login ](https://github.com/kevinbsu/CS690-FinalProject/issues/10)
  
