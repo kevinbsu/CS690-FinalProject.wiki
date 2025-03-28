@@ -83,7 +83,7 @@
 
   1. [NFR2: User interfaces of the application](https://github.com/kevinbsu/CS690-FinalProject/issues/11)
 
-* ID: UC6 (Non-Functional Req.)
+* ID: UC6 (Non-Functional Req.) *Optional*
 * Actor: System (Accessible by disabilities)
 * Flow:
   1. Users login the software
