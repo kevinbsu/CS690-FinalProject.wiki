@@ -47,10 +47,10 @@
 * Flow:
   1. User logins into the software
   2. User can attach documents (ie. warranties, policies, store details)
-  3. User receives a successful messages once completed
+  3. User receives an alert "success" message once completed
   4. User receives push notifications on some occasion of status (ie. expiring, repurchase items)
   5. User can view this documents under the product anytime
-  * Frequency of use: Not regular uses (Once a week)
+  * Frequency of use: Not regular uses (Once a month for reconcile)
 
 * UC3: Manage documents for insurance, warranties, policies in case of damage
 
