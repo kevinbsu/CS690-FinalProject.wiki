@@ -86,20 +86,7 @@
 
   1. [NFR2: User interfaces of the application](https://github.com/kevinbsu/CS690-FinalProject/issues/11)
 
-* ID: UC6 (Non-Functional Req.) *Optional*
-* Actor: System (Accessible by disabilities)
-* Flow:
-  1. Users login the software
-  2. Users can access to keyboard, see alt text for images
-  3. Users see highlights elements for easy access
-  4. Users see errors
-  * Frequency of use: Regular uses
-
-* UC6: WCAG for disabilities
-
-  1. [NFR3: WCAG requirements](https://github.com/kevinbsu/CS690-FinalProject/issues/12)
-
-* ID: UC7 (Non-Functional Req.)
+* ID: UC6 (Non-Functional Req.)
 * Actor: System (Performance)
 * Flow:
   1. Users login the software
@@ -108,6 +95,10 @@
   4. Users see errors for incomplete input fields
   * Frequency of use: Regular uses
 
-* UC7: System performance
+* UC6: System performance
 
   1. [NFR4: System Performance Requirement](https://github.com/kevinbsu/CS690-FinalProject/issues/13)
+
+### Constraints:
+The developer has to use dotnet version 8 and produce a console project as user interface
+
