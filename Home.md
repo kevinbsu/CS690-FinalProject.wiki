@@ -14,7 +14,7 @@
 * Actor: User
 * Flow:
   1. User logins into the software
-  2. User performs CRUD operations ( create, update, delete)
+  2. User performs CRUD operations ( create, remove, update, delete)
   3. User submits item names, descriptions, warranties, policies, and other necessary details
   4. User receives successful message (ie. "items created", "items removed etc.)
   * Frequency of use: everyday purchases or use (whenever the user needs)
