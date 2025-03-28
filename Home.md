@@ -1,5 +1,27 @@
 # Welcome to the CS690-FinalProject wiki!
 
+### Scenario
+Scenario: A Day in the Life of Kevin
+Morning
+
+Kevin wakes up to the sound of the washing machine clunking. “That doesn’t sound good,” he thinks. He remembers the machine is under warranty but can’t find the paperwork. “It must be in one of those drawers,” he mutters, rummaging through stacks of papers.
+
+Late Morning
+
+While working in his home office, Kevin notices a small dent in the bookshelf. “When did I buy this?” he wonders. He thinks it might still be covered by the store’s repair policy but doesn’t remember the purchase date or store details.
+
+Lunch
+
+At lunch, Kevin chats with his neighbor, who mentions a recent break-in down the street. “I should take an inventory of my valuable items,” Kevin thinks. He feels uneasy about not having a record of his electronics and other important belongings.
+
+Afternoon
+
+Later, Kevin decides to clean out his garage. He finds an old toolbox filled with random tools and parts. “Do I even know what’s in here anymore?” he asks himself, realizing he often buys duplicate items because he forgets what he already owns.
+
+Evening
+
+At the end of the day, Kevin reflects on how disorganized his home feels. “If I had a system to track what I own and important details like warranties, I’d feel so much more in control,” he resolves.
+
 ### Business Requirement
 * BR1: We create a software that helps users remember the details of their purchase details, warranties, policy, etc. and reduce the duplicated purchase items.
 * BR2: We create headings for categories (date, status, type of items) to keep track of the details and allow users to search through items quickly. 
