@@ -58,7 +58,7 @@
   2. [FR2: Users shall see push notification](https://github.com/kevinbsu/CS690-FinalProject/issues/9)
  
 * ID: UC4 (Non-Functional Req.)
-* Actor: System
+* Actor: System (Security/Authentication/Data-Integrity)
 * Flow:
   1. System asks for user login and authentication
   2. System checks for user's persistence storage
