@@ -99,6 +99,6 @@
 
   1. [NFR4: System Performance Requirement](https://github.com/kevinbsu/CS690-FinalProject/issues/13)
 
-### Constraints:
+### Constraints
 The developer has to use dotnet version 8 and produce a console project as user interface
 
