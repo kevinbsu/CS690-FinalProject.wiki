@@ -56,7 +56,9 @@
 * UC3: Manage documents for insurance, warranties, policies in case of damage
 
   1. [FR1: Users shall be able to attach documents](https://github.com/kevinbsu/CS690-FinalProject/issues/8)
-  2. [NFR1: Users shall see push notification](https://github.com/kevinbsu/CS690-FinalProject/issues/9)
+  2. [FR2: Users shall see upload button and files format](https://github.com/kevinbsu/CS690-FinalProject/issues/15)
+  3. [FR3: Users shall see the document section under each item](https://github.com/kevinbsu/CS690-FinalProject/issues/16)
+  4. [NFR1: Users shall see push notification](https://github.com/kevinbsu/CS690-FinalProject/issues/9)
  
 * ID: UC4 (Non-Functional Req.)
 * Actor: System (Security/Authentication - ie. Confidentiality, Data-Integrity)
