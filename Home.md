@@ -26,6 +26,7 @@
   * [FR2: Users shall be able to login](https://github.com/kevinbsu/CS690-FinalProject/issues/2)
   * [FR3: Users shall be able to add input fields](https://github.com/kevinbsu/CS690-FinalProject/issues/3)
   * [FR4: Users shall receive an alert message upon completion](https://github.com/kevinbsu/CS690-FinalProject/issues/4)
+  * [NFR1: UI is friendly and not distractive](https://github.com/kevinbsu/CS690-FinalProject/issues/14)
 
 * ID: UC2
 * Actor: User
@@ -40,7 +41,7 @@
 
   1. [FR1: Users shall see category headings](https://github.com/kevinbsu/CS690-FinalProject/issues/5)
   2. [FR2: Users shall be able to view more](https://github.com/kevinbsu/CS690-FinalProject/issues/6)
-  3. [FR3: Users shall be able to use search options ](https://github.com/kevinbsu/CS690-FinalProject/issues/7)
+  3. [NFR1: Users shall be able to use search options ](https://github.com/kevinbsu/CS690-FinalProject/issues/7)
  
 * ID: UC3
 * Actor: User
