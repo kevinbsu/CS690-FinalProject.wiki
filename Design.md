@@ -7,15 +7,15 @@
 
 <img width="687" alt="Purchase" src="https://github.com/user-attachments/assets/1160a9f1-4daf-4e32-af08-70f53e17c75d" />
 
-Tracker System Diagram
+* Tracker System Diagram
 
 <img width="744" alt="Tracker System" src="https://github.com/user-attachments/assets/7ca48ede-7fc4-4d80-8857-64f23583dc1b" />
 
-Attach Document Diagram
+* Attach Document Diagram
 
 <img width="573" alt="Attach Document" src="https://github.com/user-attachments/assets/648cd1f2-70a7-4a56-b7b7-f6c6210025b7" />
 
-Report Diagram
+* Report Diagram
 
 <img width="679" alt="Report" src="https://github.com/user-attachments/assets/2b935a50-1f6d-4b51-8cb1-f12a0114ab0e" />
 
