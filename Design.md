@@ -3,7 +3,7 @@
 
 ### Activity Diagrams
 
-Purchase Diagram
+* Purchase Diagram
 
 <img width="687" alt="Purchase" src="https://github.com/user-attachments/assets/1160a9f1-4daf-4e32-af08-70f53e17c75d" />
 
