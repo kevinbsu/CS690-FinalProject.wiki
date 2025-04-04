@@ -1,3 +1,5 @@
+version 1.0
+
 <img width="705" alt="Domain Model" src="https://github.com/user-attachments/assets/e9425e0d-bd94-40e2-9b5d-7c1c33c78daf" />
 
 User:
@@ -5,13 +7,15 @@ User:
 
 Purchase:
 1. name: string
-2. date: date
-3. price: double
+2. date: datetime
+3. total_cost: decimal
 
-Item:
+Items:
 1. name: string
-2. date: date
+2. date: datetime
 3. category: string
+4. price: decimal
+5. hasWarranty: boolean
 
 Store Policy:
 1. name: string
@@ -19,8 +23,9 @@ Store Policy:
 3. description: string
 
 Warranty:
-name: string
-expire: date
+1. name: string
+2. expire: date
+3. description: string
 
 (Note: Revision after peer review)
 
@@ -30,5 +35,8 @@ Clarification:
 3. Store detail is 1 to 1 relationship with purchase not individual item.
 4. Not every item has warranty, so item has 1 to 1 relationship with warranty (repair, replacement cost waive etc.)
 
-<img width="423" alt="revised_domain" src="https://github.com/user-attachments/assets/8ca2767e-1e4e-4638-b942-fe619b7a36f1" />
+version 1.1
+
+<img width="419" alt="revised_domain" src="https://github.com/user-attachments/assets/cca3a2d8-deb4-4bf9-9385-77507222aace" />
+
 
