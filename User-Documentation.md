@@ -22,7 +22,7 @@ This document is to show how to run and use a running application.
 
 <img width="308" alt="Remove" src="https://github.com/user-attachments/assets/960df13d-cc20-4882-b237-3e27a1711934" />
 
-  + For AttachDocument operation, it asks for user first to enter the item name, category, description, and expire date
+  + For AttachDocument operation, it asks for user first to enter the document details (note: please enter the item name you've created previously to match the item to document), category, description, and expire date
   + Then it displays the successfully message
 
 <img width="393" alt="AttachDoc" src="https://github.com/user-attachments/assets/52921537-393f-452c-a3db-1c00a9c01147" />
