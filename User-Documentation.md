@@ -6,6 +6,7 @@ This document is to show how to run and use a running application.
 * The ConsoleUI will show the main menu for several selections:
   + First the application asks for username and display a welcome message
   + Then it displays the main operations for selections
+  + You can use the following order of operations: Create Item, Attach Document, Display Item Details, Remove Item, and Exit Program!
 
 <img width="366" alt="Welcome" src="https://github.com/user-attachments/assets/402d169c-9dcf-4797-8798-33ea48a6cada" />
 
@@ -16,12 +17,6 @@ This document is to show how to run and use a running application.
 
 <img width="374" alt="Add" src="https://github.com/user-attachments/assets/e04b2197-c8a1-410a-a9ae-1b66121c979c" />
 
-  + For Remove Item, it will displays what you've selected and ask for name of the item
-  + Then if items match the user inputs, it will display the item successfully removed message
-  + When you re-enter the same item name, it will show item not available for the operation
-
-<img width="308" alt="Remove" src="https://github.com/user-attachments/assets/960df13d-cc20-4882-b237-3e27a1711934" />
-
   + For AttachDocument operation, it asks for user first to enter the document details (note: please enter the item name you've created previously to match the item to document), category, description, and expire date
   + Then it displays the successfully message
 
@@ -31,10 +26,17 @@ This document is to show how to run and use a running application.
 
 <img width="526" alt="Display" src="https://github.com/user-attachments/assets/cd82fd2e-9b71-4175-8b26-6332b05a6a5e" />
 
++ For Remove Item, it will displays what you've selected and ask for name of the item
+  + Then if items match the user inputs, it will display the item successfully removed message
+  + When you re-enter the same item name, it will show item not available for the operation
+
+<img width="308" alt="Remove" src="https://github.com/user-attachments/assets/960df13d-cc20-4882-b237-3e27a1711934" />
+
   + To Exit the program, you either Ctrl+C or select option 5
   + It displays program ended!
 
 <img width="231" alt="Exit" src="https://github.com/user-attachments/assets/f1719276-4ea3-4146-a908-a776b8cea9d5" />
+
 
 There are total 3 files saved in the applications: item, document, and logs.
 Items and Document db are kept separated and Logs are kept separated for all transactions.
