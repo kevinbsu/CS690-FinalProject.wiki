@@ -38,7 +38,7 @@ This document is designed to assist semi-technical person to run and maintain th
   - /Data.cs
   - /Log.cs
 
-### For User Interactions:
+### For Console Interactions:
 * Please check out : [User Documentation](https://github.com/kevinbsu/CS690-FinalProject/wiki/User-Documentation)
 * Menu functionality includes 6 options to choose: Create Item, Remove Item, AttachDocument, Display Item Details, Display All, Exit.
 * All Data are saved in tracker_items (for all item details), tracker_documents (for all document details), and tracker_log( for all user actions with timestamp)
