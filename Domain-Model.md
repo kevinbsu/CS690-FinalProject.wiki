@@ -1,5 +1,3 @@
-### Latest version 1.3
-
 ### version 1.1
 
 <img width="419" alt="revised_domain" src="https://github.com/user-attachments/assets/cca3a2d8-deb4-4bf9-9385-77507222aace" />
