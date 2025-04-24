@@ -37,6 +37,7 @@ Developer Documentation is about how to replicate the development environment fo
 * Git Clone `git clone https://github.com/kevinbsu/CS690-FinalProject.git`
 * Since main is protected, create new branch and create merge request
 * The merge will check for all required rulesets and pass all checks
+* Use the latest release for most recent update for source code [Latest release](https://github.com/kevinbsu/CS690-FinalProject/releases)
 
 ### DevOps
 * Main branch is protected and merging requires requests and pass all checks
