@@ -69,3 +69,5 @@ tracker_log.txt:
 ### Testing
 This application includes Project.Tests that uses `dotnet test` to validate Frontend, Backend, Data, Logs, and Program edge cases.
 
+### For Deployment documentation
+Check out this page: [Development Documentation](https://github.com/kevinbsu/CS690-FinalProject/wiki/Deployment--Documentation)
