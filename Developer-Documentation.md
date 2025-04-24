@@ -33,6 +33,11 @@ Developer Documentation is about how to replicate the development environment fo
 3. `zip r CS690-FinalProject.zip *` to create zip of the executables
 4. Create your version of release on Github `Release`
 
+### To Add New Feature
+* Git Clone `git clone https://github.com/kevinbsu/CS690-FinalProject.git`
+* Since main is protected, create new branch and create merge request
+* The merge will check for all required rulesets and pass all checks
+
 ### DevOps
 * Main branch is protected and merging requires requests and pass all checks
 
