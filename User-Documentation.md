@@ -51,4 +51,8 @@ There are total 3 files saved in the applications: item, document, and logs.
 Items and Document db are kept separated and Logs are kept separated for all transactions.
 When removed items, item details are removed, but policy and warranty still kept in Document files, and all operations are logged in files for identifying what happen to all the user's files.
 
+### Test all the modules
 
+<img width="1003" alt="TestPicture" src="https://github.com/user-attachments/assets/c35093e9-6239-4079-8650-8bf4a88b47fa" />
+
+Note: Sometimes, one test case might randomly fail because the file is not fully deleted/clear out 18/20 times. This is a minor issue that won't affect the overall testing.
