@@ -17,6 +17,15 @@ This document is to show how to run and use a running application.
 
 <img width="374" alt="Add" src="https://github.com/user-attachments/assets/e04b2197-c8a1-410a-a9ae-1b66121c979c" />
 
+  + Check for duplicated item name and prompt for user actions to continue to add or drop action.
+  + When user enter "y": 
+
+<img width="594" alt="Add_Duplicated" src="https://github.com/user-attachments/assets/9965cae0-648d-4586-b3e0-5ef67ac3dccc" />
+
+  + When user enter "n":
+
+<img width="860" alt="DuplicatedNotAdded" src="https://github.com/user-attachments/assets/6ab1e18a-4638-436d-88c7-8efa8638a5b7" />
+
   + For AttachDocument operation, it asks for user first to enter the document details (note: please enter the item name you've created previously to match the item to document), category, description, and expire date
   + Then it displays the successfully message
 
@@ -41,3 +50,5 @@ This document is to show how to run and use a running application.
 There are total 3 files saved in the applications: item, document, and logs.
 Items and Document db are kept separated and Logs are kept separated for all transactions.
 When removed items, item details are removed, but policy and warranty still kept in Document files, and all operations are logged in files for identifying what happen to all the user's files.
+
+
