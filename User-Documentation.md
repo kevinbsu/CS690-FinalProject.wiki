@@ -4,11 +4,11 @@ This document is to show how to run and use a running application.
 * You can follow the steps in the [Deployment Document](https://github.com/kevinbsu/CS690-FinalProject/wiki/Deployment--Documentation) to run it in your local.
 
 * The ConsoleUI will show the main menu for several selections:
-  + First the application display the app title
+  + First the application display the app title, prompt username, and display welcome message
   + Then it displays the main operations for selections
   + You can use the following order of operations: Create Item, Attach Document, Display Item Details, DisplayAll, Remove Item, and Exit Program!
 
-<img width="318" alt="welcome" src="https://github.com/user-attachments/assets/dd0da4bd-a1b3-463c-8421-3aa6d7ee9123" />
+<img width="404" alt="welcome1" src="https://github.com/user-attachments/assets/05856ff8-a88d-4037-849c-9d0c2c4abbfc" />
 
 * The application will display what option you selected
   + For Create Item, it will asks for user item, store, category, price, and purchase date details.
