@@ -59,3 +59,13 @@ When removed items, item details are removed, but policy and warranty still kept
 <img width="1003" alt="TestPicture" src="https://github.com/user-attachments/assets/c35093e9-6239-4079-8650-8bf4a88b47fa" />
 
 Note: Sometimes, one test case might randomly fail because the file is not fully deleted/clear out 18/20 times. This is a minor issue that won't affect the overall testing.
+
+### Data Format
+tracker_items.txt
+  + Apple | AppleStore | Electronic | 399.99 | 12-12-2024 
+
+tracker_documents.txt
+  + Apple | Policy | 90 days returnable | 03/12/2025 
+
+tracker_log.txt:
+  + 04/24/2025 16:49:27: Item Removed: Apple | AppleStore | Electronic | 399.99 | 12-12-2024 
