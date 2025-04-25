@@ -1,7 +1,3 @@
-### version 1.1
-
-<img width="419" alt="revised_domain" src="https://github.com/user-attachments/assets/cca3a2d8-deb4-4bf9-9385-77507222aace" />
-
 ### version 1.0
 
 <img width="705" alt="Domain Model" src="https://github.com/user-attachments/assets/e9425e0d-bd94-40e2-9b5d-7c1c33c78daf" />
@@ -39,5 +35,10 @@ Clarification:
 3. Store detail is 1 to 1 relationship with purchase not individual item.
 4. Not every item has warranty, so item has 1 to 1 relationship with warranty (repair, replacement cost waive etc.)
 
+### version 1.1
 
+<img width="419" alt="revised_domain" src="https://github.com/user-attachments/assets/cca3a2d8-deb4-4bf9-9385-77507222aace" />
 
+### version 1.2
+
+<img width="390" alt="Screenshot 2025-04-24 at 10 08 29 PM" src="https://github.com/user-attachments/assets/7f7b3b6d-63e6-4547-8705-10a013e715c0" />
