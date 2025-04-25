@@ -42,3 +42,7 @@ Clarification:
 ### version 1.2
 
 <img width="390" alt="Screenshot 2025-04-24 at 10 08 29 PM" src="https://github.com/user-attachments/assets/7f7b3b6d-63e6-4547-8705-10a013e715c0" />
+
+### version 1.3 (Optional)
+
+<img width="498" alt="Screenshot 2025-04-24 at 10 25 36 PM" src="https://github.com/user-attachments/assets/9da4bd4f-1a93-4f86-8cbe-d2b64c95e285" />
