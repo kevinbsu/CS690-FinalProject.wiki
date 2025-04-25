@@ -67,8 +67,10 @@ Developer Documentation is about how to replicate the development environment fo
 ### Data Format
 tracker_items.txt
   + Apple | AppleStore | Electronic | 399.99 | 12-12-2024 
-tracker_documents.txt:
+
+tracker_documents.txt
   + Apple | Policy | 90 days returnable | 03/12/2025 
+
 tracker_log.txt:
   + 04/24/2025 16:49:27: Item Removed: Apple | AppleStore | Electronic | 399.99 | 12-12-2024 
 
